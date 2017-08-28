@@ -1,6 +1,4 @@
-# Estudo de modelagem de dados
-
-## Banco de dados - MySQL e PostGreSQL
+# Banco de dados - MySQL e PostGreSQL
 
 ## MySQL 
 Ferramenta de banco de dados gratuita, leve, rápida e segura. Tem bons recursos de programação e administração, recomendado para aplicações de pequeno e médio porte.   
