@@ -2,7 +2,8 @@
 
 ## Banco de dados - MySQL e PostGreSQL
 
-## MySQL - Ferramenta de banco de dados gratuita, leve, rápida e segura. Tem bons recursos de programação e administração, recomendado para aplicações de pequeno e médio porte.   
+## MySQL 
+Ferramenta de banco de dados gratuita, leve, rápida e segura. Tem bons recursos de programação e administração, recomendado para aplicações de pequeno e médio porte.   
 [Download: ](https://dev.mysql.com/downloads/mysql/)
 
 ## Oque é Banco de Dados?
